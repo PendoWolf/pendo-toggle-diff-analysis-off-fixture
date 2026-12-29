@@ -44,6 +44,9 @@ export default function App() {
         <button data-testid="btn-increment" onClick={() => run("increment", api.increment)}>
           Increment
         </button>
+        <button data-testid="btn-qaw-1798584768286" onClick={() => run("qaw-1798584768286", api.increment)}>
+          QAW 1798584768286
+        </button>
         <button data-testid="btn-qaw-1798504336594" onClick={() => run("qaw-1798504336594", api.increment)}>
           QAW 1798504336594
         </button>
